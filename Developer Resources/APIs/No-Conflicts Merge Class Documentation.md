@@ -1,6 +1,6 @@
 This document was created by the [PetranWay Autodocumentation Utility](https://bitbucket.org/ChrisCilino/labview-auto-documentation/src/master/).
 
-[TOC]
+[[_TOC_]]
 
 # Charter
 
@@ -22,7 +22,11 @@ C:\PetranWay\Reuse Development\LabVIEW_Git\Merge Operations\No-Conflicts Merge\N
 
 # Members
 
-|Member Name|Scope|Dynamic Dispatch|Must Override|Must Use Parent Implementation|Description|Prototype|
-|-|-|-|-|-|-|-|
-|Set Create Merge Commit|public|FALSE|FALSE|FALSE||![Set Create Merge Commitc.png](https:///Developer%20Resources/APIs/Images/No-Conflicts%20Merge%20Class%20Documentation/Set%20Create%20Merge%20Commitc.png)|
-|Merge|public|TRUE|FALSE|FALSE|Perform a merge of the "Target" into the current branch. If Target is not specified, then the branch will merge "the remote-tracking branches that the current branch is configured to use as its upstream". See https://git-scm.com/docs/git-merge for more details. The Status Message is for display only, and cannot be guaranteed for use with scripting.|![Mergec.png](https:///Developer%20Resources/APIs/Images/No-Conflicts%20Merge%20Class%20Documentation/Mergec.png)|
+|Member Name|Scope|Dynamic Dispatch|Must Override|Must Use Parent Implementation|Description\ Prototype|
+|-|-|-|-|-|-|
+|Set Create Merge Commit|public|FALSE|FALSE|FALSE|![Set Create Merge Commitc.png](https://github.com/chrisb2244/LabVIEW_Git/-/wikis//Developer%20Resources/APIs/Images/No-Conflicts%20Merge%20Class%20Documentation/Set%20Create%20Merge%20Commitc.png)|
+|| | | | ||
+|| | | | ||
+|Merge|public|TRUE|FALSE|FALSE|![Mergec.png](https://github.com/chrisb2244/LabVIEW_Git/-/wikis//Developer%20Resources/APIs/Images/No-Conflicts%20Merge%20Class%20Documentation/Mergec.png)|
+|| | | | |Perform a merge of the "Target" into the current branch. If Target is not specified, then the branch will merge "the remote-tracking branches that the current branch is configured to use as its upstream". See https://git-scm.com/docs/git-merge for more details. The Status Message is for display only, and cannot be guaranteed for use with scripting.|
+|| | | | ||
